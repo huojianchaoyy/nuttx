@@ -26,7 +26,7 @@ nuttx_add_kernel_library(drivers)
 # ivshmem) are included automatically.
 nuttx_add_subdirectory()
 
-# The TEE, SENT and Trace32 drivers are discovered through their own
+# The TEE, SENT, Trace32 and safety drivers are discovered through their own
 # CMakeLists.txt.
 target_sources(drivers PRIVATE drivers_initialize.c)
 target_include_directories(drivers PRIVATE ${CMAKE_CURRENT_LIST_DIR})

@@ -121,6 +121,7 @@
 #define _RPTUNBASE      (0x5000) /* Remote processor tunneling ioctl commands */
 #define _VIRTIOBASE     (0x5100) /* VirtIO ioctl commands */
 #define _WLIOCBASE      (0x8b00) /* Wireless modules ioctl network commands */
+#define _SAFETYBASE     (0x8c00) /* Safety modules ioctl commands */
 #define _DMABUFBASE     (0x8d00) /* DMA-Buf modules ioctl commands */
 
 /* boardctl() commands share the same number space */
@@ -901,6 +902,11 @@
 
 #define _DMABUFIOCVALID(c)    (_IOC_TYPE(c)==_DMABUFBASE)
 #define _DMABUFIOC(nr)        _IOC(_DMABUFBASE,nr)
+
+/* Safety driver ioctl definitions ******************************************/
+
+#define _SAFETYIOCVALID(c) (_IOC_TYPE(c)==_SAFETYBASE)
+#define _SAFETYIOC(nr)     _IOC(_SAFETYBASE,nr)
 
 /****************************************************************************
  * Public Type Definitions
