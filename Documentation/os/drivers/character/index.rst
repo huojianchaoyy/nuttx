@@ -77,6 +77,7 @@ Character device drivers have these properties:
   quadrature.rst
   rc.rst
   rf.rst
+  safety.rst
   serial.rst
   timers/index.rst
   touchscreen.rst
