@@ -2069,6 +2069,38 @@ config DEBUG_SENSORS_INFO
 
 endif # DEBUG_SENSORS
 
+config DEBUG_SAFETY
+	bool "Safety Debug Features"
+	default n
+	depends on SAFETY
+	---help---
+		Enable safety driver debug features.
+
+if DEBUG_SAFETY
+
+config DEBUG_SAFETY_ERROR
+	bool "Safety Error Output"
+	default n
+	depends on DEBUG_ERROR
+	---help---
+		Enable safety driver error output to SYSLOG.
+
+config DEBUG_SAFETY_WARN
+	bool "Safety Warnings Output"
+	default n
+	depends on DEBUG_WARN
+	---help---
+		Enable safety driver warning output to SYSLOG.
+
+config DEBUG_SAFETY_INFO
+	bool "Safety Informational Output"
+	default n
+	depends on DEBUG_INFO
+	---help---
+		Enable safety driver informational output to SYSLOG.
+
+endif # DEBUG_SAFETY
+
 config DEBUG_SPI
 	bool "SPI Debug Features"
 	default n
