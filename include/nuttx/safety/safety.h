@@ -1,6 +1,8 @@
 /****************************************************************************
  * include/nuttx/safety/safety.h
  *
+ * SPDX-License-Identifier: Apache-2.0
+ *
  * Licensed to the Apache Software Foundation (ASF) under one or more
  * contributor license agreements.  See the NOTICE file distributed with
  * this work for additional information regarding copyright ownership.  The
@@ -110,11 +112,8 @@ struct safety_lowerhalf_s
  ****************************************************************************/
 
 #ifdef __cplusplus
-#define EXTERN extern "C"
 extern "C"
 {
-#else
-#define EXTERN extern
 #endif
 
 /****************************************************************************
@@ -139,7 +138,6 @@ int safety_register(FAR struct safety_lowerhalf_s *lower,
                     enum safety_module_e module,
                     size_t result_size);
 
-#undef EXTERN
 #ifdef __cplusplus
 }
 #endif
